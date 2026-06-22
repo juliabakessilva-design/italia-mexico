@@ -1,0 +1,16 @@
+body {
+    background-color: #390879;
+    color: greenyellow;
+    font-family: "Croissant One", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+}
+
+button {
+    background-color: #7B2CBF;
+    color: #F7FFD1;
+    font-family: "Croissant One", sans-serif;
+}
